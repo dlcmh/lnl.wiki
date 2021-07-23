@@ -34,3 +34,5 @@ In `theme.config.js`, change:
 - `titleSuffix: ' – Nextra'` to eg `titleSuffix: ' | LnL',`
 
 Amend the structure of the sidebar menu in `meta.json` files.
+
+MDX goodness.
