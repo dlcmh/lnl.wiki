@@ -18,7 +18,7 @@ Click _Go to Dashboard_ > _Edit_ (next to repo name) > _Domains_ > _Edit_ (next 
 
 Click _General_ (in the sidebar) replace with your desired vercel.com project name.
 
-### Clone the newly-created repo to local for development
+### (C) Clone the newly-created repo to local for development
 
 `yarn install`
 
