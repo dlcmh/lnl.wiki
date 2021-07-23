@@ -1,4 +1,4 @@
-## Create a new doc site
+## Create a new Next.js doc site
 
 ### (A) Go to your vercel.com dashboard
 
@@ -18,7 +18,10 @@ Click _Go to Dashboard_ > _Edit_ (next to repo name) > _Domains_ > _Edit_ (next 
 
 Click _General_ (in the sidebar) replace with your desired vercel.com project name.
 
-### (C) Clone the newly-created repo to local for development
+## Local development
+
+### (A) Clone the newly-created repo to local for development
 
 `yarn install`
 
+`yarn dev`
