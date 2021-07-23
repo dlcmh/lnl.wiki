@@ -63,7 +63,9 @@ Observe that `packages/nextra/src/index.js` calls (A) `packages/nextra/src/loade
 
 Files (A) & (B) are still calling deprecated Stork Search APIs. They are responsible for building the search index from the content inside a filtered list of files (MD & MDX only). These calls aren't compatible with the latest macOS executables, hence this search can't be run locally on macOS machines.
 
-## Benefits of hosting Next.js sites on vercel.com
+## Benefits...
+
+### (A) Hosting Next.js sites on vercel.com
 
 - kinda DDOS-proof - `wrk -t10 -c100 -d10s --latency ${your_doc_site}` gets your IP banned after a few runs, router restart required if on ISP-provided dynamic IP
 - `next build` can take up quite a lot of memory - this isn't a constraint on vercel.com
