@@ -37,8 +37,10 @@ Click _General_ (in the sidebar) replace with your desired vercel.com project na
 
 #### MDX goodness.
 
-## Enabling search
+## Enabling [Stork Search](https://stork-search.net) ([repo](https://github.com/jameslittle230/stork))
 
 Hacky steps ahead, as for some reason, the author(s) have not decided to make it active out of the box.
 
 `git clone https://github.com/vercel/swr-site`
+
+Copy `bin` folder from `swr-site` to `${your_doc_repo}` - in this folder is the compiled executable (that only can run in *nix environments).
