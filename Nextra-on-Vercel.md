@@ -42,6 +42,7 @@ Click _General_ (in the sidebar) replace with your desired vercel.com project na
 Hacky steps ahead, as for some reason, the author(s) have not decided to make it active out of the box.
 
 Bump the versions, with the following command, of the `next`, `nextra`, & `nextra-theme-docs` libraries to match those in `swr-site`:
+
 `yarn add next@^11.0.1 nextra@^1.0.0-beta.2 nextra-theme-docs@^1.2.0-beta.2`
 
 `git clone https://github.com/vercel/swr-site`
