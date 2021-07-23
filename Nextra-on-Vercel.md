@@ -28,11 +28,11 @@ Click _General_ (in the sidebar) replace with your desired vercel.com project na
 
 ### (B) Explore
 
-In `theme.config.js`, change:
+#### In `theme.config.js`, change:
 
 - `repository: 'https://github.com/shuding/nextra'` to `${your_doc_repo}`
 - `titleSuffix: ' – Nextra'` to eg `titleSuffix: ' | LnL',`
 
-Amend the structure of the sidebar menu in `meta.json` files.
+#### Amend the structure of the sidebar menu in `meta.json` files.
 
-MDX goodness.
+#### MDX goodness
