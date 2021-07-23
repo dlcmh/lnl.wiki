@@ -4,4 +4,4 @@
 
 https://vercel.com/dashboard - click __New Project__
 
-In the Clone Template section, click __Browse All Templates →__
+In the Clone Template section, click _Browse All Templates →_
