@@ -17,3 +17,8 @@ In the Create a Team section, click _Skip_ - enjoy viewing the deployment animat
 Click _Go to Dashboard_ > _Edit_ (next to repo name) > _Domains_ > _Edit_ (next to auto-generated domain) and replace with your desired subdomain - you'll be prevented from entering duplicates.
 
 Click _General_ (in the sidebar) replace with your desired vercel.com project name.
+
+### Clone the newly-created repo to local for development
+
+`yarn install`
+
