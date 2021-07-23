@@ -25,3 +25,7 @@ Click _General_ (in the sidebar) replace with your desired vercel.com project na
 `yarn install`
 
 `yarn dev`
+
+### (B) Explore
+
+In ``, change `repository: 'https://github.com/shuding/nextra'` to `${your_doc_repo}`
