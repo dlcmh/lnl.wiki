@@ -48,3 +48,13 @@ Copy the `bin` folder from `swr-site` to `${your_doc_repo}` - in this folder is 
 In `package.json`, change `"build": "next build"` to `"build": "STORK_PATH=$(pwd)/bin/stork.bin next build"`
 
 Search for `unstable_stork` settings in `swr-site` and ensure `${your_doc_repo}` has this set up the same way.
+
+### Source code for Stork Search invocations
+
+`git clone https://github.com/shuding/nextra`
+
+Checkout the `core` branch.
+
+Observe that `packages/nextra/src/index.js` calls (A) `packages/nextra/src/loader.js` & (B) `packages/nextra/src/stork-index.js`.
+
+Files (A) & (B) are still using deprecated Stork Search APIs. They are responsible for building the search index from the content inside a filtered list of files (MD & MDX only).
