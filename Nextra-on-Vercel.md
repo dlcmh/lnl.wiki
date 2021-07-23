@@ -10,4 +10,4 @@ Click _Documentation Starter Kit_ - this builds a [Nextra](https://github.com/sh
 
 Follow the instructions to connect the deployment on Vercel to your git repository.
 
-In the Create a Team section, click _Skip_
+In the Create a Team section, click _Skip_ - enjoy viewing the deployment animation and reading the logs.
