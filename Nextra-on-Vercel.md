@@ -11,3 +11,7 @@ Click _Documentation Starter Kit_ - this builds a [Nextra](https://github.com/sh
 Follow the instructions to connect the deployment on Vercel to your git repository.
 
 In the Create a Team section, click _Skip_ - enjoy viewing the deployment animation and reading the logs.
+
+### (B) Edit for a nicer vercel.com subdomain
+
+Click _Go to Dashboard_ > _Edit_ (next to repo name) > _Domains_ > _Edit_ (next to auto-generated domain) and replace with your desired subdomain - you'll be prevented from entering duplicates.
