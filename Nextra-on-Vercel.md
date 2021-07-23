@@ -28,4 +28,4 @@ Click _General_ (in the sidebar) replace with your desired vercel.com project na
 
 ### (B) Explore
 
-In ``, change `repository: 'https://github.com/shuding/nextra'` to `${your_doc_repo}`
+In `theme.config.js`, change `repository: 'https://github.com/shuding/nextra'` to `${your_doc_repo}`
