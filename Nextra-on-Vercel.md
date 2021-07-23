@@ -57,4 +57,4 @@ Checkout the `core` branch.
 
 Observe that `packages/nextra/src/index.js` calls (A) `packages/nextra/src/loader.js` & (B) `packages/nextra/src/stork-index.js`.
 
-Files (A) & (B) are still using deprecated Stork Search APIs. They are responsible for building the search index from the content inside a filtered list of files (MD & MDX only).
+Files (A) & (B) are still calling deprecated Stork Search APIs. They are responsible for building the search index from the content inside a filtered list of files (MD & MDX only). These calls aren't compatible with the latest macOS executables, hence this search can't be run locally on macOS machines.
