@@ -32,6 +32,7 @@ Click _General_ (in the sidebar) replace with your desired vercel.com project na
 
 - `repository: 'https://github.com/shuding/nextra'` to `${your_doc_repo}`
 - `titleSuffix: ' – Nextra'` to eg `titleSuffix: ' | LnL',`
+- `footerText: <>MIT {new Date().getFullYear()} © Nextra.</>` to `footerText: <>MIT {new Date().getFullYear()} © LnL.</>`
 
 #### Amend the structure of the sidebar menu in `meta.json` files.
 
