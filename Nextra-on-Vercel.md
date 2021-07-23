@@ -43,4 +43,6 @@ Hacky steps ahead, as for some reason, the author(s) have not decided to make it
 
 `git clone https://github.com/vercel/swr-site`
 
-Copy `bin` folder from `swr-site` to `${your_doc_repo}` - in this folder is the compiled executable (that only can run in *nix environments).
+Copy the `bin` folder from `swr-site` to `${your_doc_repo}` - in this folder is the compiled executable (that only can run in *nix environments).
+
+In `package.json`, change `"build": "next build"` to `"build": "STORK_PATH=$(pwd)/bin/stork.bin next build"`
