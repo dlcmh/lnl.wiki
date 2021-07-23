@@ -35,4 +35,4 @@ Click _General_ (in the sidebar) replace with your desired vercel.com project na
 
 #### Amend the structure of the sidebar menu in `meta.json` files.
 
-#### MDX goodness
+#### MDX goodness.
