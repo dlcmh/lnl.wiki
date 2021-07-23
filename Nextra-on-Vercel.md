@@ -65,5 +65,5 @@ Files (A) & (B) are still calling deprecated Stork Search APIs. They are respons
 
 ## Benefits of hosting Next.js sites on vercel.com
 
-- `wrk -t10 -c100 -d10s --latency ${your_doc_site}` gets your IP banned after a few runs.
-- 
+- kinda DDOS-proof - `wrk -t10 -c100 -d10s --latency ${your_doc_site}` gets your IP banned after a few runs, router restart required if on ISP-provided dynamic IP
+- `next build` can take up quite a lot of memory - this isn't a constraint on vercel.com
