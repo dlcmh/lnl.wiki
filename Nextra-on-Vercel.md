@@ -1,4 +1,4 @@
-## Create a new Next.js doc site
+## (I) Create a new Next.js doc site
 
 ### (A) Go to your vercel.com dashboard
 
@@ -18,7 +18,7 @@ Click _Go to Dashboard_ > _Edit_ (next to repo name) > _Domains_ > _Edit_ (next 
 
 Click _General_ (in the sidebar) replace with your desired vercel.com project name.
 
-## Local development
+## (II) Local development
 
 ### (A) Clone the newly-created repo to local for development
 
@@ -37,7 +37,7 @@ Click _General_ (in the sidebar) replace with your desired vercel.com project na
 
 #### MDX goodness.
 
-## Enabling [Stork Search](https://stork-search.net) ([repo](https://github.com/jameslittle230/stork))
+## (III) Enabling [Stork Search](https://stork-search.net) ([repo](https://github.com/jameslittle230/stork))
 
 Hacky steps ahead, as for some reason, the author(s) have not decided to make it active out of the box.
 
@@ -63,9 +63,20 @@ Observe that `packages/nextra/src/index.js` calls (A) `packages/nextra/src/loade
 
 Files (A) & (B) are still calling deprecated Stork Search APIs. They are responsible for building the search index from the content inside a filtered list of files (MD & MDX only). These calls aren't compatible with the latest macOS executables, hence this search can't be run locally on macOS machines.
 
-## Benefits...
+## (IV) Benefits...
 
 ### (A) Hosting Next.js sites on vercel.com
 
 - kinda DDOS-proof - `wrk -t10 -c100 -d10s --latency ${your_doc_site}` gets your IP banned after a few runs, router restart required if on ISP-provided dynamic IP
 - `next build` can take up quite a lot of memory - this isn't a constraint on vercel.com
+- spin up tons of doc sites
+
+### (B) Stork Search vs Algolia DocSearch
+
+- site can be private or behind a firewall
+
+### (C) Nextra vs Docusaurus
+
+- MDX
+- access to Next.js features such as `getStaticProps`, `getServerSideProps`, etc
+- easy to clone `swr-site` & modify to requirements
