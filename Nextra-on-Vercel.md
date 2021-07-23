@@ -5,3 +5,5 @@
 https://vercel.com/dashboard - click _New Project_
 
 In the Clone Template section, click _Browse All Templates →_
+
+Click _Documentation Starter Kit_ - this builds a Nextra-powered (branch: `master`) site that uses its [`nextra-theme-docs`](https://github.com/shuding/nextra/tree/core/packages/nextra-theme-docs) package (branch: `core`)
