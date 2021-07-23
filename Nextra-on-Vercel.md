@@ -46,3 +46,5 @@ Hacky steps ahead, as for some reason, the author(s) have not decided to make it
 Copy the `bin` folder from `swr-site` to `${your_doc_repo}` - in this folder is the compiled executable (that only can run in *nix environments).
 
 In `package.json`, change `"build": "next build"` to `"build": "STORK_PATH=$(pwd)/bin/stork.bin next build"`
+
+Search for `unstable_stork` settings in `swr-site` and ensure `${your_doc_repo}` has this set up the same way.
