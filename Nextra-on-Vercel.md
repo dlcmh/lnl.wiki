@@ -36,3 +36,9 @@ Click _General_ (in the sidebar) replace with your desired vercel.com project na
 #### Amend the structure of the sidebar menu in `meta.json` files.
 
 #### MDX goodness.
+
+## Enabling search
+
+Hacky steps ahead, as for some reason, the author(s) have not decided to make it active out of the box.
+
+`git clone https://github.com/vercel/swr-site`
